@@ -2,7 +2,7 @@
 
 ozo-preseed-library is a collection of debian-installer preseed files for
 unattended Debian installs. It's the Debian counterpart of
-ozo-kickstart-library (`~/Git/Orchestrator/ozo-kickstart-library`), which
+ozo-kickstart-library (`~/Git/Orchestrator/OZO-Kickstart-Library`), which
 holds the AlmaLinux kickstarts. It holds published examples only (D15); today
 that's one file, a general Debian 13 virtual machine.
 

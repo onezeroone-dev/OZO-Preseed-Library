@@ -1,6 +1,6 @@
 # OZO Preseed Library
 
-The OZO Preseed Library is a collection of preseed files for unattended Debian installs; it has one file so far. A preseed file answers every question the Debian installer (debian-installer) would otherwise ask, so a machine installs from start to finish without anyone at the keyboard. It's the Debian counterpart of [the OZO Kickstart Library](https://github.com/onezeroone-dev/ozo-kickstart-library), which does the same for AlmaLinux.
+The OZO Preseed Library is a collection of preseed files for unattended Debian installs; it has one file so far. A preseed file answers every question the Debian installer (debian-installer) would otherwise ask, so a machine installs from start to finish without anyone at the keyboard. It's the Debian counterpart of [the OZO Kickstart Library](https://github.com/onezeroone-dev/OZO-Kickstart-Library), which does the same for AlmaLinux.
 
 The files are published examples, for people who run Linux virtual machines (guests) on a KVM host. **They're examples to learn from and a starting point for your own, more secure preseed, not finished production files.** Read a file before you use it, and see [Before you use one for real](#before-you-use-one-for-real).
 
