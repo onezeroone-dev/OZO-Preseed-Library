@@ -1,6 +1,8 @@
 # ozo-preseed-library: lab improvements, plan 1
 
-**Status: Implemented on `development`, live-tested in a nested guest, not
+Status: **Done** 2026-12-09. Merged to `main`; the lab preseed has since moved to OZO-Lab (D15).
+
+**Earlier status: Implemented on `development`, live-tested in a nested guest, not
 merged** (Linny, 2026-12-08). Drafted 2026-12-06; approved by the human
 2026-12-08 (D9) and revised the same day from the hand restore (see
 "Revision 2026-12-08"). It reaches `main` only through merge-release without

@@ -25,4 +25,4 @@ Legend: `[x]` done · `[~]` in progress · `[ ]` pending · `[-]` dropped
 
 | Plan file | Status | Notes |
 |---|---|---|
-| `plans/ozo-preseed-library-lab-improvements-plan-1.md` | Draft | Lab preseed improvements: the general test tooling Linny installed by hand on the Debian lab VM on 2026-12-06 (contrib, test tools, MariaDB, ZFS DKMS with ARC cap). Written 2026-12-06 by Linny; two open questions for the human. Pairs with ozo-kickstart-library's lab-improvements plan 1. |
+| `plans/ozo-preseed-library-lab-improvements-plan-1.md` | Done 2026-12-09 | Lab preseed improvements: the general test tooling Linny installed by hand on the Debian lab VM on 2026-12-06 (contrib, test tools, MariaDB, ZFS DKMS with ARC cap). Written 2026-12-06 by Linny; two open questions for the human. Pairs with ozo-kickstart-library's lab-improvements plan 1. |
